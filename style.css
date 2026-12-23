@@ -236,8 +236,6 @@ margin-right: 24px;
 @media (max-width: 480px) {
   .about-content { text-align: center; }
   .avatar { width: 94px; height: 94px; float: none; margin: 0 auto 15px; }
-  .about-text {
-}
   .skills-grid .skill, .project-grid .project { width: calc(100% - 12px); }
   .timeline-item { padding: 13px; }
   .nav a { padding: 7px 11px; margin: 0 3.5px 7px; }
